@@ -48,7 +48,7 @@ Once you calibrate the parameters press 's' to save configuration parameters.
 **5. n-blocks:** On Lego Reader the  _**nblocks**_ variable that set the number of blocks of the mesh. So, if more or less blocks is needed press the button "+" or "-" respectively.
 
 **6. Patterns:** Show patterns that are being read in the moment. To change the color pattern, you need to click inside on the square cell of the pattern. Once you choose the parameters press 's' to save the new patterns.
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/hue_result.png)
+![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/patterns.png)
 
 **7. Final Results**: The final processing is seen in canvasColor
 ![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/canvasDescription.jpeg)
