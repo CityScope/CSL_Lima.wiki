@@ -30,27 +30,35 @@ To start using the Lego Reader, download the folder and press the play button. T
 **3. Perspective correction:** The four points represent the control perspective coordinates. To change points coordinates, pressed and dragged the mouse. This four points are goint to work as the new (0,0)/ (width,0) / (width,height) / (0,height) points on the second canvas
 
 <p align="center">
- <src="https://github.com/javierazd1305/CSL_Lima/blob/master/projects/LegoReader/data/img/perspective_result.png">
+ <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/perspective_result.png">
 </p>
 
 
 **4. Color calibration**: Once on calibration mode, to change the parameters is needed to press and drag the color line to the new parameters.
 
 Modify white parameters and yellow bias on white
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/white_result.png)
-
+<p align="center">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/white_result.png">
+</p>
 Modify black parameters and red bias on black
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/black_result.png)
-
+<p align="center">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/black_result.png">
+</p>
 Modify color range limits for other colors
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/hue_result.png)
-
+<p align="center">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/hue_result.png">
+</p>
 Once you calibrate the parameters press 's' to save configuration parameters.
 
 **5. n-blocks:** On Lego Reader the  _**nblocks**_ variable that set the number of blocks of the mesh. So, if more or less blocks is needed press the button "+" or "-" respectively.
 
 **6. Patterns:** Show patterns that are being read in the moment. To change the color pattern, you need to click inside on the square cell of the pattern. Once you choose the parameters press 's' to save the new patterns.
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/patterns.png)
+<p align="center">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/patterns.png">
+</p>
 
 **7. Final Results**: The final processing is seen in canvasColor
-![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/canvasDescription.jpeg)
+<p align="center">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/canvasDescription.jpeg">
+</p>
+
