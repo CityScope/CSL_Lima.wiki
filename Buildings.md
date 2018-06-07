@@ -30,4 +30,4 @@ To start using the Buildings sketch, download the folder and press the play butt
 **5. Mouse clicked functionality in patterns canvas :** Change the pattern color configuration. Need to safe after changing the patterns colors
 
 **6. Final Results**: 
-![alt text](https://github.com/vaap1997/CSL_Lima/blob/master/projects/Buildings/data/img/Result01.png)
+![alt text](https://github.com/CityScope/CSL_Lima/blob/master/projects/Buildings/data/img/Result01.png)
