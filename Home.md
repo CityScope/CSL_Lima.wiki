@@ -1,1 +1,13 @@
 Welcome to the CSL_Lima wiki!
+
+Repository used by University del Pacifico in Lima for the design, development and deployment of CityScope Project related project.
+
+# **Projects**
+1. **Lego Reader Project** 
+Color recognition using HSB color model. Creates a mesh with nblocks x nblocks (number of blocks), assign a color to each block reading what the camera sees.
+
+2.  **Buildings**
+Create buildings in real time while interacts with the Lego Reader. Predefined configurations of each pattern are drawn in 3D.
+
+3. **Graphics**
+Basic templates for different kinds of graphics changing with time. Includes bar graphics, line graphics, pie ring graphics, population graphics, radial line graphics and speedometer for KPIs
