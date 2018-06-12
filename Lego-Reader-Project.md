@@ -36,11 +36,11 @@ To start using the Lego Reader, download the folder and press the play button. T
 
 **4. Color calibration**: Once on calibration mode, to change the parameters is needed to press and drag the color line to the new parameters.
 
-Modify white parameters and yellow bias on white
+Modify white parameters(s-saturation, b-brightness) and yellow bias on white(s-saturation, Hmin/Hmax - hue range permitted for yellow)
 <p align="center">
   <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/white2.png">
 </p>
-Modify black parameters and red bias on black
+Modify black parameters(b - brightness) and red bias on black (b-brightness, s-saturation)
 <p align="center">
   <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/black2.png">
 </p>
