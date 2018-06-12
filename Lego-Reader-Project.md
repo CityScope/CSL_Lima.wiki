@@ -12,8 +12,8 @@ To start using the Lego Reader, download the folder and press the play button. T
 |     DOWN    | Decrease brightness level in 1                                   |
 |     RIGHT    | Increment saturation level in 1                                   |
 |     LEFT      | Decrease saturation level in 1                                    |
-|       +          | Add a new column and row in the mesh                    |
-|       -          | Delete a column and a row in the mesh                    |
+|       +          | Add a new pattern grid column and row in the mesh                    |
+|       -          | Delete a pattern grid column and row in the mesh                    |
 |      s            | Save perspective points, brightness level, contrast level and color levels configurations |
 |       r          | Turn on/off the corner detection algorithm |
 
