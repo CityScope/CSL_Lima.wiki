@@ -38,15 +38,15 @@ To start using the Lego Reader, download the folder and press the play button. T
 
 Modify white parameters and yellow bias on white
 <p align="center">
-  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/white_result.png">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/white2.png">
 </p>
 Modify black parameters and red bias on black
 <p align="center">
-  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/black_result.png">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/black2.png">
 </p>
 Modify color range limits for other colors
 <p align="center">
-  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/hue_result.png">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/other2.png">
 </p>
 Once you calibrate the parameters press 's' to save configuration parameters.
 
@@ -59,6 +59,6 @@ Once you calibrate the parameters press 's' to save configuration parameters.
 
 **7. Final Results**: The final processing is seen in canvasColor
 <p align="center">
-  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/canvasDescription.jpeg">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/LegoReader/data/img/main.png">
 </p>
 
