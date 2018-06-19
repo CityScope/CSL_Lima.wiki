@@ -11,3 +11,6 @@ Create buildings in real time while interacts with the Lego Reader. Predefined c
 
 3. **Graphics**
 Basic templates for different kinds of graphics changing with time. Includes bar graphics, line graphics, pie ring graphics, population graphics, radial line graphics and speedometer for KPIs
+
+4. **QRreader** 
+Creates a mesh with nblocks x nblocks (number of blocks), assign a QR value to each block, if it exist, reading what the camera sees.
