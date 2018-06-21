@@ -26,7 +26,7 @@ To start using the Lego Reader, download the folder and press the play button. T
 |      b           | Change to calibration mode for black                          |
 |      o           | Change to calibration mode for other colors  |
 
-**2. Keyboard functionality in legendColor** Change colors ranges.
+**2. Keyboard functionality in Pattern** Change number of patterns.
 
 |      Key      |                      Funcionality                             |
 | ------------- | ------------------------------------------------------------- |
