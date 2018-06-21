@@ -26,6 +26,12 @@ To start using the Lego Reader, download the folder and press the play button. T
 |      b           | Change to calibration mode for black                          |
 |      o           | Change to calibration mode for other colors  |
 
+**2. Keyboard functionality in legendColor** Change colors ranges.
+
+|      Key      |                      Funcionality                             |
+| ------------- | ------------------------------------------------------------- |
+|      UP       | Add a new pattern                          |
+|      DOWN     | Delete the last pattern                          |
 
 **3. Perspective correction:** The four points represent the control perspective coordinates. To change points coordinates, pressed and dragged the mouse. This four points are goint to work as the new (0,0)/ (width,0) / (width,height) / (0,height) points on the second canvas
 
