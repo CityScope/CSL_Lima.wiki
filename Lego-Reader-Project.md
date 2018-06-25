@@ -2,7 +2,9 @@
 To use this project is necessary to install [OpenCV](https://github.com/atduskgreg/opencv-processing). This library is in processing libraries list.
 
 ## **Getting start**
-To start using the Lego Reader, download the folder and press the play button. Then, make some configuration modifications (according to the context) to improve the color processing (detailed below).
+1. Double click on ``` LegoReader.pde ```
+2. Press the play button 
+3. Make some configuration to set up the scanning according to the size of the grid, the type of lego block, the lighting conditions as detailed below:
 
 **1. Keyboard functionality in principal canvas :** arrows let reduce the image color noise.
 
