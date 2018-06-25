@@ -6,7 +6,7 @@ To use this project is necessary to install [OpenCV](https://github.com/atduskgr
 2. Press the play button 
 3. Make some configuration to set up the scanning according to the size of the grid, the type of lego block, the lighting conditions as detailed below:
 
-**1. Keyboard functionality in principal canvas :** arrows let reduce the image color noise.
+**1. Keyboard functionality in principal canvas LegoReader:** arrows let reduce the image color noise.
 
 |      Key        |                      Funcionality                                           |
 | ------------- | ----------------------------------------------------------- |
@@ -20,7 +20,7 @@ To use this project is necessary to install [OpenCV](https://github.com/atduskgr
 |       r          | Turn on/off the corner detection algorithm |
 
 
-**2. Keyboard functionality in legendColor** Change colors ranges.
+**2. Keyboard functionality in ColorRange** Change colors ranges.
 
 |      Key      |                      Funcionality                             |
 | ------------- | ------------------------------------------------------------- |
@@ -28,7 +28,7 @@ To use this project is necessary to install [OpenCV](https://github.com/atduskgr
 |      b           | Change to calibration mode for black                          |
 |      o           | Change to calibration mode for other colors  |
 
-**2. Keyboard functionality in Pattern** Change number of patterns.
+**2. Keyboard functionality in Patterns** Change number of patterns.
 
 |      Key      |                      Funcionality                             |
 | ------------- | ------------------------------------------------------------- |
