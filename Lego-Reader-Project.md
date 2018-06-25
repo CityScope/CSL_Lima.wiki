@@ -1,5 +1,5 @@
 ## **Libraries needed**
-For use this project is necessary to install [OpenCV](https://github.com/atduskgreg/opencv-processing). This library is in processing libraries list.
+To use this project is necessary to install [OpenCV](https://github.com/atduskgreg/opencv-processing). This library is in processing libraries list.
 
 ## **Getting start**
 To start using the Lego Reader, download the folder and press the play button. Then, make some configuration modifications (according to the context) to improve the color processing (detailed below).
