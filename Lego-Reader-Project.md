@@ -18,7 +18,7 @@ To use this project is necessary to install [OpenCV](https://github.com/atduskgr
 |       -          | Delete a pattern grid column and row in the mesh                    |
 |      s            | Save perspective points, brightness level, contrast level and color levels configurations |
 |       r          | Turn on/off the corner detection algorithm |
-
+|       f          | Turn on/off flip option |
 
 **2. Keyboard functionality in ColorRange** Change colors ranges.
 
