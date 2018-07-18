@@ -1,6 +1,8 @@
 ## **Libraries needed**
 To use this project it is necessary to install [Zxing](http://cagewebdev.com/zxing4processing-processing-library/) and [OpenCV](https://github.com/atduskgreg/opencv-processing). These libraries can be found in processing's library list.
 
+Note: For Zxing be sure to rename the libray folder to ```zxing4p3``` when you download it, it might be call ```zxing4p3.3.x```
+
 ## **Getting start**
 To start using the QRreader, download the folder and press the play button. This repository creates a mesh with a qr values if it exists
 
