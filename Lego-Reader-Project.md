@@ -1,5 +1,5 @@
 ## **Libraries needed**
-To use this project is necessary to install [OpenCV](https://github.com/atduskgreg/opencv-processing). This library is in processing libraries list.
+To use this project is necessary to install [processing.video.*](https://processing.org/reference/libraries/video/index.html) and [java.util.Collections](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html). This library is in processing libraries list.
 
 ## **Getting start**
 1. Double click on ``` LegoReader.pde ```
