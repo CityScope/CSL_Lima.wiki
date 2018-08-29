@@ -14,3 +14,6 @@ Basic templates for different kinds of graphics changing with time. Includes bar
 
 4. **[QRreader](https://github.com/CityScope/CSL_Lima/wiki/QRreader)** 
 Creates a mesh with nblocks x nblocks (number of blocks), assign a QR value to each block, if it exist, reading what the camera sees.
+
+5. **[Graphics](https://github.com/CityScope/CSL_Lima/wiki/Graphics)**
+This model is based on fuzzy logic inference. It consists in assigning a vulnerability index to each hospital, based on population density and traffic congestion. This index is the input for an optimization system, where a distance matrix assigns one hospital per each school. This script allows to visualize Lima's network with hospitals and schools, and shows a path by clicking each hospital or school.
