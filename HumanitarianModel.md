@@ -2,7 +2,7 @@
 To use this project, it is necessary to install [Path_Finder](http://www.lagers.org.uk/pfind/download.html) and [java.util.Map](https://docs.oracle.com/javase/7/docs/api/java/util/Map.html). The first library is in processing's library list.
 
 ## **Acknowledgment**
-This representation is based on from (ABM repository)[https://github.com/markusand/ABM] from Mark Vilella
+This representation is based on from [ABM repository](https://github.com/markusand/ABM) from Mark Vilella
 
 ## **Getting started**
 1. Double click on ``` HumanitarianModel.pde ```.
