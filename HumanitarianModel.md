@@ -50,10 +50,10 @@ This representation is based on from [ABM repository](https://github.com/markusa
 
 **9. Final results:** The shortest route will be drawn in _**Zoom**_. It might be the case that the route goes outside the delimited area.
 <p align="center">
-  <img src="https://github.com/vaap1997/HumanitarianModel/blob/master/data/results.PNG">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/HumanitarianModel/data/results.png">
 </p>
 
 The shortest route will change wether a lane is added or deleted, which can be seen in the following image:
 <p align="center">
-  <img src="https://github.com/vaap1997/HumanitarianModel/blob/master/data/results2.png">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/HumanitarianModel/data/results2.png">
 </p>
