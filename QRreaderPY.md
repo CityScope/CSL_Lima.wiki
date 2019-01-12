@@ -12,6 +12,8 @@ Math is install by default with python. To install the others go to terminal and
 
 To finish follow the steps to [download pyzbar](https://www.learnopencv.com/barcode-and-qr-code-scanner-using-zbar-and-opencv/) 
 
+Matplotlib can give an error in mac. To solve it create a file call matplotlibrc in ~/.matplotlib add the following code: **backend: TkAgg**
+
 ## **Getting start**
 To start using the QRreader, download the folder, go to the project folder on terminal and print **python3 cityScopeQRreader.py9**. This repository creates a mesh with a qr values if it exists
 
