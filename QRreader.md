@@ -22,7 +22,7 @@ The four points represent the control perspective coordinates. To change the coo
 **3. Final results**
 
 <p align="center">
-  <img src="https://github.com/CityScope/CSL_Lima/blob/UP/projects/QRreader/data/Results/result02.png">
+  <img src="https://github.com/CityScope/CSL_Lima/blob/master/projects/QRreader/data/Results/result02.png">
 </p>
 
 
