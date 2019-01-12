@@ -17,3 +17,6 @@ Creates a mesh with nblocks x nblocks (number of blocks), assign a QR value to e
 
 5. **[Humanitarian Model Project](https://github.com/CityScope/CSL_Lima/wiki/HumanitarianModel)**
 This model is based on fuzzy logic inference. It consists in assigning a vulnerability index to each hospital, based on population density and traffic congestion. This index is the input for an optimization system, where a distance matrix assigns one hospital per each school. This script allows to visualize Lima's network with hospitals and schools, and shows a path by clicking each hospital or school.
+
+6. **[QRreaderPY Project](https://github.com/CityScope/CSL_Lima/tree/master/projects/QRreaderPY)** 
+It is a conversion of the original QRreader to a python script in order to increase its efficiency. Creates a n x n grid. Reads what the camera sees and, if a QR code is found within a blocks, assigns that value to the corresponding block.
